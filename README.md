@@ -1,42 +1,101 @@
-# Vesper
+<p align="center">
+  <img src="assets/vesper.svg" width="100%" alt="Vesper — Pick up where you left off.">
+</p>
 
-A remote-friendly video app for Android TV projectors and Apple silicon Macs. Browse shows and movies, resume where you left off, and get recommendations based on what you watch and rate.
+<p align="center">
+  <strong>Movies and shows on your projector or Mac.</strong><br>
+  Find a title with a few taps, turn on the big screen and come back to the exact episode you left.
+</p>
 
-## [Download the latest release](https://github.com/guangshinhaha/vesper/releases/latest)
+<p align="center">
+  <a href="https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper.apk"><img src="assets/tv.svg" width="352" alt="Download Vesper.apk for Android TV or projector, 4.4 MB"></a>
+  &nbsp;
+  <a href="https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper-Mac.zip"><img src="assets/mac.svg" width="352" alt="Download Vesper-Mac.zip for Apple silicon, 9.7 MB"></a>
+</p>
 
-| Device | Download | Requirements |
+<p align="center">
+  <a href="https://github.com/guangshinhaha/vesper/releases/latest"><strong>Release notes</strong></a> &nbsp; · &nbsp;
+  <a href="#install-vesper">Installation</a> &nbsp; · &nbsp;
+  <a href="#remote-controls">Controls</a> &nbsp; · &nbsp;
+  <a href="https://github.com/guangshinhaha/vesper/releases/latest/download/SHA256SUMS.txt">Checksums</a>
+</p>
+
+<img src="assets/home.png" width="100%" alt="Vesper Home showing Resume at 0:36 for Billions, season 1 episode 2, with a row of recommendations">
+
+## Your next watch
+
+**Start with a few favorites.** Open **For You → Pick favorites** and choose a few titles you love. Vesper uses your ratings, saves and viewing history to suggest what to watch next. Filter by mood or let **Pick for me** choose one.
+
+**Skip the typing.** Try `BCS` for *Better Call Saul* or `GOT` for *Game of Thrones*. Vesper searches 121 featured titles on your device while the online catalog loads.
+
+<p align="center">
+  <img src="assets/similar.png" width="49%" alt="More like Billions, with five suggestions and a reason for each">
+  <img src="assets/title.png" width="49%" alt="Better Call Saul with a season selector and episode list">
+</p>
+
+**Follow a recommendation.** On any title, choose **More like this**. Open a suggestion to see its episodes. Press Back to return to the same poster. Exploring similar titles leaves your ratings alone.
+
+## Install Vesper
+
+### Android TV &amp; projectors
+
+1. Open this page in the projector browser and download [Vesper.apk](https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper.apk).
+2. Open **Downloads**, select the APK and confirm the Android installation. Install over your existing copy to keep your history.
+3. Open Vesper and press **OK** on a title. English captions come on automatically when the source provides them.
+
+You’ll need Android 6 or later, a working Android System WebView and permission to install APKs. The LUMOS FLOAT needs an Android-capable model.
+
+### Mac
+
+Download [Vesper-Mac.zip](https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper-Mac.zip), unzip it and move **Vesper** to Applications. The app requires an Apple silicon Mac running macOS 13 or later. macOS may block the locally signed build because it has not been notarized by Apple.
+
+## Remote controls
+
+Start with the controls hidden. Press **Up** to reveal the bottom bar or **Down** to open captions.
+
+| Action | Projector remote | Mac |
 | --- | --- | --- |
-| Android TV or compatible projector | [Vesper.apk](https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper.apk) | Android 6 or later, Android System WebView and permission to install APKs |
-| Mac | [Vesper-Mac.zip](https://github.com/guangshinhaha/vesper/releases/latest/download/Vesper-Mac.zip) | Apple silicon, macOS 13 or later |
+| Play or pause | OK | Space |
+| Move through controls | ← → then OK | ← → then Return |
+| Jump through the video | Hold ← or → and release | Hold ← or → and release |
+| Open the timeline | ↑ twice | ↑ twice |
+| Next episode, when available | ↑ three times, then OK | Click Next episode |
+| Captions and text size | ↓ then Text style | C then Text style |
+| Cancel a jump or go back | Back | Esc |
 
-[SHA-256 checksums](https://github.com/guangshinhaha/vesper/releases/latest/download/SHA256SUMS.txt) are available for both downloads. The Mac app is locally signed and has not been notarized by Apple. macOS may block opening it.
+Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adjust how long the controls stay visible.
 
-### On a projector
+## Watching on two devices
 
-1. Open this page in the projector browser and select **Vesper.apk**. You can also send the installer from the Mac app under **Profile → Updates**.
-2. Open the downloaded file and confirm installation. To keep existing history, install over your existing copy.
-3. Use the arrow keys to browse and OK to select. From a title, choose **More like this** for related picks.
+Vesper saves your place, My List and ratings locally. Pairing is optional. Your recommendations run on the device.
 
-| During playback | Remote |
-| --- | --- |
-| Play or pause | OK with controls hidden |
-| Open the control bar | Up |
-| Captions and text size | Down with controls hidden |
-| Jump forward or back | Left or Right with controls hidden |
-| Preview a longer jump | Hold a direction and release to jump |
-| Cancel a preview or exit playback | Back |
+<details>
+<summary><strong>Sync watch history over home Wi-Fi</strong></summary>
 
-English captions are selected when available. On older, low-memory devices, Auto picture mode uses the compatibility player. You can change it in **Profile → Playback**.
+Open **Profile → Watch history → Enable projector sync** on your Mac. On the projector, open **Profile → Watch history**, enter the Mac IP address and private pairing key shown in Vesper, then choose **Pair and sync**. Keep both apps open on the same Wi-Fi while syncing. If one device is off, changes catch up next time both are connected.
 
-### On a Mac
+</details>
 
-Unzip the download, move Vesper to Applications and open it. Use the arrow keys and Return, or the mouse. Esc goes back and F toggles full screen during playback.
+<details>
+<summary><strong>Update with just the remote</strong></summary>
 
-## Data and connectivity
+Open **Profile → Updates** on the Mac and switch on **Wi-Fi updates**. On the projector, open **Profile → Updates → Check for updates** and confirm the installation. If discovery fails, use the Mac IP shown in the Updates panel.
 
-- History, ratings and My List are stored on your device. You can optionally pair a projector with your own Mac to sync while both apps are open on home Wi-Fi.
-- **For You** uses local preferences. Pick favorites to personalize a new library.
-- GitHub hosts manual downloads. The in-app updater checks a Mac on your home Wi-Fi when enabled.
-- Vesper uses third-party LookMovie catalog pages and embedded playback. Using the app contacts external services. Availability, startup time, subtitles and buffering depend on the source, connection and device. Use only content you are authorized to access.
+The built-in updater uses home Wi-Fi. You can also download a [release](https://github.com/guangshinhaha/vesper/releases/latest) directly from GitHub while the Mac is off.
 
-This repository distributes the installers and release notes. It hosts no video streams. Vesper is an independent project.
+</details>
+
+<details>
+<summary><strong>Get smoother playback on a low-memory projector</strong></summary>
+
+Keep **Profile → Playback → Preload** on **Smart**. When memory and Wi-Fi allow, Vesper prepares a video while you read the title page. Look for **Ready to play**. If the projector is short on memory, choose **Off**.
+
+If audio plays over a gray screen, choose **Picture → Compatibility**. Version 1.4.1 selects this automatically for older WebViews on low-memory devices. Testing used a 1 GB Android 9 emulator. Some titles, including *Inception* on that emulator, may still fail.
+
+</details>
+
+---
+
+Vesper is an independent app that uses LookMovie catalog pages and embedded playback. Browsing and playback contact third-party services. Video requires internet access. Availability, startup time, buffering and captions depend on the source and device. Use content you’re authorized to access.
+
+This repository distributes installers, documentation and release notes. It hosts no video streams.
