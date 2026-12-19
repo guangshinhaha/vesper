@@ -65,6 +65,14 @@ Start with the controls hidden. Press **Up** to reveal the bottom bar or **Down*
 
 Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adjust how long the controls stay visible.
 
+## If a movie keeps loading
+
+**On the FLOAT, wait eight seconds, then press Right → OK for Check & retry.** Vesper checks the title page with Android’s own network connection and saves reusable player files for later visits. If you see a source countdown, let it finish.
+
+You can also choose **Profile → Playback → Test video**. Android plays a muted 0.8 MB test pattern from Apple. A successful test means the projector can stream this sample. Individual movies still depend on the site’s player and your connection to its video server.
+
+Both options work with the Mac off.
+
 ## Watching on two devices
 
 Vesper saves your place, My List and ratings locally. Pairing is optional. Your recommendations run on the device.
