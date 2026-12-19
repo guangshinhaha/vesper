@@ -26,7 +26,7 @@
 
 **Scroll to explore.** Home mixes new arrivals with deeper catalog pages and 34 genre rows. Your ratings, saves and viewing history shape the order. Use **See all** for more pages, or open **Movies** and **TV Shows** to browse the latest listings directly.
 
-**More like…** rows use LookMovie’s public “You may also like” lists. Vesper requests the selected title page, so the site can see which title was requested. Vesper ranks suggestions on your device. Nearby rows refresh in three-hour windows, and cached posters and listings help you browse on slow connections.
+**More like…** rows use LookMovie’s public “You may also like” lists. Vesper requests the selected title page, so the site can see which title was requested. Vesper ranks suggestions on your device. Nearby rows refresh in three-hour windows. Vesper keeps cached listings for slow connections, releases distant posters and cancels requests for rows you scroll past.
 
 **Start with a few favorites.** Open **For You → Pick favorites** and choose a few titles you love. Vesper uses your ratings, saves and viewing history to suggest what to watch next. Filter by mood or let **Pick for me** choose one.
 
