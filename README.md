@@ -67,7 +67,9 @@ Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adju
 
 ## If a movie keeps loading
 
-**On the FLOAT, wait eight seconds, then press Right → OK for Check & retry.** Vesper checks the title page with Android’s own network connection and saves reusable player files for later visits. If you see a source countdown, let it finish.
+**Vesper 1.5.1 keeps the movie loading while it checks the connection.** If the page hasn’t responded after 12 seconds, the FLOAT starts this check automatically. To start it yourself after eight seconds, press **Right → OK** for **Check & retry**.
+
+Android has more time to connect and can retry a dropped connection once. If a source countdown begins, let it finish. The screen shows where the connection stopped if the site remains unreachable.
 
 You can also choose **Profile → Playback → Test video**. Android plays a muted 0.8 MB test pattern from Apple. A successful test means the projector can stream this sample. Individual movies still depend on the site’s player and your connection to its video server.
 
