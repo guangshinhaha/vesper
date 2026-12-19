@@ -65,6 +65,10 @@ Start with the controls hidden. Press **Up** to reveal the bottom bar or **Down*
 
 Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adjust how long the controls stay visible.
 
+### If audio continues but the picture freezes
+
+On Android, Vesper tries to refresh a stalled picture when the clock advances and video is buffered. To refresh it yourself, press **Up → Edit → Refresh picture**. The player seeks to the current position without reloading the page. The movie can briefly pause while the decoder catches up.
+
 ## If a movie keeps loading
 
 **Cloudflare DNS is optional on Android.** To enable it, choose **Profile → Playback → Cloudflare DNS → Use Cloudflare** and approve Android’s connection request. If the system dialog won’t respond to the arrows, use the remote’s mouse mode if available.
@@ -86,7 +90,7 @@ Vesper saves your place, My List and ratings locally. Pairing is optional. Your 
 <details>
 <summary><strong>Sync watch history over home Wi-Fi</strong></summary>
 
-Open **Profile → Watch history → Enable projector sync** on your Mac. On the projector, open **Profile → Watch history**, enter the Mac IP address and private pairing key shown in Vesper, then choose **Pair and sync**. Keep both apps open on the same Wi-Fi while syncing. If one device is off, changes catch up next time both are connected.
+Open **Profile → Watch history → Enable projector sync** on your Mac. On the projector, open **Profile → Watch history**, enter the Mac IP address and private pairing key shown in Vesper, then choose **Pair and sync**. Keep both apps open on the same Wi-Fi while syncing. On Android, leave the player to sync your latest position. If one device is off, changes catch up next time both are connected.
 
 </details>
 
