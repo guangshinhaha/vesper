@@ -97,6 +97,8 @@ Open **Profile → Watch history → Enable projector sync** on your Mac. On the
 <details>
 <summary><strong>Update with just the remote</strong></summary>
 
+From 1.5.4, the projector allows five minutes per installer download and up to one minute without data. Older versions retain the shorter timeout until you install the update. If the download keeps starting over, choose **Profile → Updates → Send to FLOAT over Wi-Fi** on the updated Mac and open the temporary address in the FLOAT browser. Install over the existing app.
+
 Open **Profile → Updates** on the Mac and switch on **Wi-Fi updates**. On the projector, open **Profile → Updates → Check for updates** and confirm the installation. If discovery fails, use the Mac IP shown in the Updates panel.
 
 The built-in updater uses home Wi-Fi. You can also download a [release](https://github.com/guangshinhaha/vesper/releases/latest) directly from GitHub while the Mac is off.
