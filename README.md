@@ -24,6 +24,10 @@
 
 ## Your next watch
 
+**Scroll to explore.** Home mixes new arrivals with deeper catalog pages and 34 genre rows. Your ratings, saves and viewing history shape the order. Use **See all** for more pages, or open **Movies** and **TV Shows** to browse the latest listings directly.
+
+**More like…** rows use LookMovie’s public “You may also like” lists. Vesper requests the selected title page, so the site can see which title was requested. Vesper ranks suggestions on your device. Nearby rows refresh in three-hour windows, and cached posters and listings help you browse on slow connections.
+
 **Start with a few favorites.** Open **For You → Pick favorites** and choose a few titles you love. Vesper uses your ratings, saves and viewing history to suggest what to watch next. Filter by mood or let **Pick for me** choose one.
 
 **Skip the typing.** Try `BCS` for *Better Call Saul* or `GOT` for *Game of Thrones*. Vesper searches 121 featured titles on your device while the online catalog loads.
@@ -69,7 +73,7 @@ Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adju
 
 Press **Up → Color** on the bottom bar. Select **Vivid** for richer colors or **Bright** to lift a dark scene. Use **↑ ↓** to choose brightness, contrast or saturation and **← →** to adjust it. Choose **Original** to clear adjustments. The changes last until you leave the video.
 
-**Continue Watching** keeps your latest unfinished title first. Press **Down** from the featured movie to reach it. Home rotates the feature daily using the local catalog and recent movie listings you’ve browsed.
+**Continue Watching** keeps your latest unfinished title first. Press **Down** from the featured movie to reach it. Home rotates the feature daily using the local catalog and recent movie listings.
 
 ### If audio continues but the picture freezes
 
