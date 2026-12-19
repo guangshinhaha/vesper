@@ -65,6 +65,12 @@ Start with the controls hidden. Press **Up** to reveal the bottom bar or **Down*
 
 Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adjust how long the controls stay visible.
 
+### Adjust the picture
+
+Press **Up → Color** on the bottom bar. Select **Vivid** for richer colors or **Bright** to lift a dark scene. Use **↑ ↓** to choose brightness, contrast or saturation and **← →** to adjust it. Choose **Original** to clear adjustments. The changes last until you leave the video.
+
+**Continue Watching** keeps your latest unfinished title first. Press **Down** from the featured movie to reach it. Home rotates the feature daily using the local catalog and recent movie listings you’ve browsed.
+
 ### If audio continues but the picture freezes
 
 On Android, Vesper tries to refresh a stalled picture when the clock advances and video is buffered. To refresh it yourself, press **Up → Edit → Refresh picture**. The player seeks to the current position without reloading the page. The movie can briefly pause while the decoder catches up.
