@@ -67,7 +67,11 @@ Choose **Edit** on the bottom bar to change skip intervals, hide buttons or adju
 
 ## If a movie keeps loading
 
-**Vesper 1.5.1 keeps the movie loading while it checks the connection.** If the page hasn’t responded after 12 seconds, the FLOAT starts this check automatically. To start it yourself after eight seconds, press **Right → OK** for **Check & retry**.
+**Cloudflare DNS is optional on Android.** To enable it, choose **Profile → Playback → Cloudflare DNS → Use Cloudflare** and approve Android’s connection request. If the system dialog won’t respond to the arrows, use the remote’s mouse mode if available.
+
+Vesper uses Android’s VPN slot to select Cloudflare DNS for this app while it’s open. It remembers your choice. The video connects directly to the source. Vesper sets no default VPN route and runs no video proxy. Other apps retain their DNS settings. Turn the option off in Playback to restore the Android default. Firmware and network restrictions can affect availability.
+
+**Vesper keeps the movie loading while it checks the connection.** If the page hasn’t responded after 12 seconds, the FLOAT starts this check automatically. To start it yourself after eight seconds, press **Right → OK** for **Check & retry**.
 
 Android has more time to connect and can retry a dropped connection once. If a source countdown begins, let it finish. The screen shows where the connection stopped if the site remains unreachable.
 
