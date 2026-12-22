@@ -39,6 +39,23 @@
 
 **Follow a recommendation.** On any title, choose **More like this**. Open a suggestion to see its episodes. Press Back to return to the same poster. Exploring similar titles leaves your ratings alone.
 
+## C-Drama
+
+Choose **C-Drama** for Kubb series. Browse mainland China, Hong Kong or Taiwan, or filter by **Mandarin** and **Cantonese**. Use **Search → C-Drama** to search Kubb directly. The catalog opens on demand and keeps recent listings on your device.
+
+Open an episode, save a show to **My List** or resume from **Continue Watching**. Your remote works the same way across sources.
+
+| To check | Where to look |
+| --- | --- |
+| Simplified or Traditional Chinese subtitles | Press **Down** for captions. English remains the default when available. |
+| Spoken language or dub | Choose **Up → Audio**. Available languages depend on the title. |
+| Video quality | Select the resolution on the bottom bar. The number shows decoded video height. Some choices require provider access. |
+| Whether each catalog responds | Open **Profile → Sources**. Select **Check again** for a fresh result from your network. Individual videos can still be unavailable. |
+
+### Continue Watching on Android TV
+
+On a compatible launcher, choose **Profile → Watch history → Add Continue Watching to TV Home**. If needed, enable Vesper under **Customize your Home screen** on the TV. Anyone using the TV can see the titles. Return to Watch history to remove the row.
+
 ## Install Vesper
 
 ### Android TV &amp; projectors
@@ -126,6 +143,6 @@ If audio plays over a gray screen, choose **Picture → Compatibility**. Version
 
 ---
 
-Vesper is an independent app that uses LookMovie catalog pages and embedded playback. Browsing and playback contact third-party services. Video requires internet access. Availability, startup time, buffering and captions depend on the source and device. Use content you’re authorized to access.
+Vesper is an independent app that uses LookMovie and Kubb catalog pages and embedded playback. Browsing and playback contact third-party services. Video requires internet access. Availability, startup time, buffering and captions depend on the source and device. Use content you’re authorized to access.
 
 This repository distributes installers, documentation and release notes. It hosts no video streams.
