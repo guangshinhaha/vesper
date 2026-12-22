@@ -52,7 +52,13 @@ Open an episode, save a show to **My List** or resume from **Continue Watching**
 | Video quality | Select the resolution on the bottom bar. The number shows decoded video height. Some choices require provider access. |
 | Whether each catalog responds | Open **Profile → Sources**. Select **Check again** for a fresh result from your network. Individual videos can still be unavailable. |
 
+### Pin Vesper on Android
+
+Open **Profile → Home Screen**. Vesper checks your current launcher. If **Pin Vesper** appears, select it and approve the launcher prompt. Use **Check again** to check the result. The launcher controls placement. If it does not accept shortcuts, open Vesper from **Apps**.
+
 ### Continue Watching on Android TV
+
+**Profile → Home Screen** also checks the status of the TV channel. Android can register a row even when the launcher has no place to display it.
 
 On a compatible launcher, choose **Profile → Watch history → Add Continue Watching to TV Home**. If needed, enable Vesper under **Customize your Home screen** on the TV. Anyone using the TV can see the titles. Return to Watch history to remove the row.
 
